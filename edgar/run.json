@@ -1,15 +1,15 @@
 {
- "startedAt": "2026-11-21T21:15:25.869Z",
- "endedAt": "2026-11-21T21:17:12.578Z",
- "durationSeconds": 107,
+ "startedAt": "2026-11-28T22:16:11.566Z",
+ "endedAt": "2026-11-28T22:17:54.434Z",
+ "durationSeconds": 103,
  "complete": true,
  "universe": {
   "kind": "archive",
-  "day": "2026-11-20",
+  "day": "2026-11-27",
   "members": 503
  },
- "written": 11,
- "unchanged": 492,
+ "written": 13,
+ "unchanged": 490,
  "failed": [],
  "noCik": [],
  "noFacts": [],
@@ -29,14 +29,14 @@
   "VYLR (0)"
  ],
  "facts": {
-  "total": 686862,
+  "total": 687178,
   "perCompany": {
    "median": 1455,
    "min": 39,
    "max": 1893
   }
  },
- "bytes": 6662523,
+ "bytes": 6665716,
  "metrics": {
   "TotalRevenue": {
    "companies": 501,
@@ -221,13 +221,13 @@
   "RevenueFromContractWithCustomerExcludingAssessedTax": 278,
   "ProfitLoss": 84,
   "ShortTermBorrowings": 247,
-  "PaymentsOfDividends": 209,
   "PaymentsToAcquireProductiveAssets": 136,
+  "PaymentsOfDividends": 209,
   "LongTermDebtAndCapitalLeaseObligations": 156,
   "DebtInstrumentCarryingAmount": 168,
   "OtherShortTermBorrowings": 36,
-  "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities": 81,
   "RevenueFromContractWithCustomerIncludingAssessedTax": 45,
+  "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities": 81,
   "EarningsPerShareBasicAndDiluted": 62,
   "WeightedAverageNumberOfShareOutstandingBasicAndDiluted": 43,
   "DepreciationAmortizationAndAccretionNet": 51,
