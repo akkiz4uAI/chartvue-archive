@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-01",
+  "startedAt": "2026-12-01T09:58:11.975Z",
+  "endedAt": "2026-12-01T10:00:52.628Z",
+  "durationSeconds": 161,
+  "complete": true,
+  "problems": [],
+  "datasets": {
+    "symbols": {
+      "fetched": 13303,
+      "sourceCreated": {
+        "nasdaqlisted": "1201202603:01",
+        "otherlisted": "1201202603:01"
+      },
+      "file": "symbols.json.gz",
+      "bytes": 280583
+    },
+    "universe": {
+      "fetched": 503,
+      "revision": {
+        "id": 1384572480,
+        "timestamp": "2026-11-08T23:01:02Z"
+      },
+      "file": "universe.json.gz",
+      "bytes": 41150
+    },
+    "fundamentals": {
+      "fetched": 503,
+      "expected": 503,
+      "failedCount": 0,
+      "file": "fundamentals.json.gz",
+      "bytes": 911518,
+      "failed": [],
+      "modulesMissing": [
+        "FISV (defaultKeyStatistics)",
+        "FOX (earningsTrend)"
+      ]
+    },
+    "financials": {
+      "fetched": 503,
+      "expected": 503,
+      "failedCount": 0,
+      "file": "financials.json.gz",
+      "bytes": 1816989,
+      "failed": [],
+      "typesEmptyForAll": []
+    }
+  }
+}
