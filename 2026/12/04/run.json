@@ -1,19 +1,21 @@
 {
   "date": "2026-12-04",
-  "startedAt": "2026-12-04T10:41:02.201Z",
-  "endedAt": "2026-12-04T10:43:42.736Z",
+  "startedAt": "2026-12-05T02:55:38.272Z",
+  "endedAt": "2026-12-05T02:58:19.529Z",
   "durationSeconds": 161,
-  "complete": true,
-  "problems": [],
+  "complete": false,
+  "problems": [
+    "financials: 6 types empty for every symbol: quarterlyDilutedEPS, annualDilutedEPS, trailingDilutedEPS, quarterlyDilutedAverageShares, annualDilutedAverageShares, trailingDilutedAverageShares"
+  ],
   "datasets": {
     "symbols": {
-      "fetched": 13314,
+      "fetched": 13308,
       "sourceCreated": {
-        "nasdaqlisted": "1204202603:02",
-        "otherlisted": "1204202603:02"
+        "nasdaqlisted": "1204202621:32",
+        "otherlisted": "1204202621:32"
       },
       "file": "symbols.json.gz",
-      "bytes": 280889
+      "bytes": 280748
     },
     "universe": {
       "fetched": 503,
@@ -22,14 +24,14 @@
         "timestamp": "2026-11-08T23:01:02Z"
       },
       "file": "universe.json.gz",
-      "bytes": 41150
+      "bytes": 41152
     },
     "fundamentals": {
       "fetched": 503,
       "expected": 503,
       "failedCount": 0,
       "file": "fundamentals.json.gz",
-      "bytes": 909941,
+      "bytes": 905707,
       "failed": [],
       "modulesMissing": [
         "FISV (defaultKeyStatistics)",
@@ -41,9 +43,16 @@
       "expected": 503,
       "failedCount": 0,
       "file": "financials.json.gz",
-      "bytes": 1816552,
+      "bytes": 1538882,
       "failed": [],
-      "typesEmptyForAll": []
+      "typesEmptyForAll": [
+        "quarterlyDilutedEPS",
+        "annualDilutedEPS",
+        "trailingDilutedEPS",
+        "quarterlyDilutedAverageShares",
+        "annualDilutedAverageShares",
+        "trailingDilutedAverageShares"
+      ]
     }
   }
 }
