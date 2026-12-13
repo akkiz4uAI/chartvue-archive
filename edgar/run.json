@@ -1,15 +1,15 @@
 {
- "startedAt": "2026-12-05T22:30:16.731Z",
- "endedAt": "2026-12-05T22:31:59.283Z",
- "durationSeconds": 103,
+ "startedAt": "2026-12-13T06:08:14.796Z",
+ "endedAt": "2026-12-13T06:09:56.843Z",
+ "durationSeconds": 102,
  "complete": true,
  "universe": {
   "kind": "archive",
-  "day": "2026-12-04",
+  "day": "2026-12-12",
   "members": 503
  },
- "written": 14,
- "unchanged": 489,
+ "written": 12,
+ "unchanged": 491,
  "failed": [],
  "noCik": [],
  "noFacts": [],
@@ -22,6 +22,7 @@
   "Q (1)",
   "RDDT (2)",
   "SKYD (1)",
+  "SN (2)",
   "SNDK (2)",
   "SOLV (2)",
   "SW (2)",
@@ -29,14 +30,14 @@
   "VYLR (0)"
  ],
  "facts": {
-  "total": 687438,
+  "total": 685309,
   "perCompany": {
-   "median": 1455,
+   "median": 1453,
    "min": 39,
    "max": 1893
   }
  },
- "bytes": 6668394,
+ "bytes": 6648536,
  "metrics": {
   "TotalRevenue": {
    "companies": 501,
@@ -95,7 +96,7 @@
    }
   },
   "CurrentLiabilities": {
-   "companies": 425,
+   "companies": 424,
    "earliestYear": {
     "min": 2007,
     "median": 2009,
@@ -127,7 +128,7 @@
    }
   },
   "OrdinarySharesNumber": {
-   "companies": 487,
+   "companies": 486,
    "earliestYear": {
     "min": 2006,
     "median": 2009,
@@ -135,7 +136,7 @@
    }
   },
   "LongTermDebt": {
-   "companies": 477,
+   "companies": 478,
    "earliestYear": {
     "min": 2004,
     "median": 2009,
@@ -151,7 +152,7 @@
    }
   },
   "FinanceLeaseLiability": {
-   "companies": 261,
+   "companies": 260,
    "earliestYear": {
     "min": 2016,
     "median": 2019,
@@ -159,7 +160,7 @@
    }
   },
   "ShortTermBorrowings": {
-   "companies": 310,
+   "companies": 309,
    "earliestYear": {
     "min": 2007,
     "median": 2011,
@@ -183,7 +184,7 @@
    }
   },
   "CashDividendsPaid": {
-   "companies": 410,
+   "companies": 409,
    "earliestYear": {
     "min": 2007,
     "median": 2008,
@@ -197,41 +198,41 @@
   "ProfitLoss": 84,
   "OperatingIncomeLoss": 420,
   "DepreciationDepletionAndAmortization": 363,
-  "StockholdersEquity": 496,
-  "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": 327,
+  "StockholdersEquity": 495,
+  "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": 326,
   "Assets": 503,
-  "LiabilitiesCurrent": 425,
+  "LiabilitiesCurrent": 424,
   "NetCashProvidedByUsedInOperatingActivities": 501,
-  "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": 199,
+  "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": 198,
   "EarningsPerShareDiluted": 496,
   "WeightedAverageNumberOfDilutedSharesOutstanding": 496,
-  "dei:EntityCommonStockSharesOutstanding": 474,
-  "LongTermDebt": 428,
-  "LongTermDebtNoncurrent": 279,
+  "dei:EntityCommonStockSharesOutstanding": 473,
+  "LongTermDebt": 429,
+  "LongTermDebtNoncurrent": 280,
   "OperatingLeaseLiability": 491,
-  "ShortTermBorrowings": 247,
+  "ShortTermBorrowings": 246,
   "CashAndCashEquivalentsAtCarryingValue": 488,
   "PaymentsToAcquireProductiveAssets": 136,
-  "PaymentsOfDividendsCommonStock": 284,
-  "Revenues": 401,
-  "SalesRevenueNet": 209,
-  "NetIncomeLossAvailableToCommonStockholdersBasic": 307,
+  "PaymentsOfDividendsCommonStock": 282,
+  "Revenues": 399,
+  "SalesRevenueNet": 208,
+  "NetIncomeLossAvailableToCommonStockholdersBasic": 306,
   "DepreciationAndAmortization": 200,
-  "CommonStockSharesOutstanding": 397,
-  "FinanceLeaseLiability": 261,
+  "CommonStockSharesOutstanding": 396,
+  "FinanceLeaseLiability": 260,
   "CommercialPaper": 133,
-  "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 155,
+  "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 157,
   "PaymentsToAcquirePropertyPlantAndEquipment": 396,
-  "PaymentsOfDividends": 209,
-  "LongTermDebtAndCapitalLeaseObligations": 156,
-  "DebtInstrumentCarryingAmount": 168,
+  "PaymentsOfDividends": 210,
+  "LongTermDebtAndCapitalLeaseObligations": 155,
+  "DebtInstrumentCarryingAmount": 169,
   "OtherShortTermBorrowings": 36,
   "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities": 81,
-  "RevenueFromContractWithCustomerIncludingAssessedTax": 45,
+  "RevenueFromContractWithCustomerIncludingAssessedTax": 44,
   "EarningsPerShareBasicAndDiluted": 62,
   "WeightedAverageNumberOfShareOutstandingBasicAndDiluted": 43,
   "DepreciationAmortizationAndAccretionNet": 51,
-  "RevenuesNetOfInterestExpense": 6,
+  "RevenuesNetOfInterestExpense": 7,
   "PaymentsForCapitalImprovements": 26
  },
  "tagsNeverFound": [],
