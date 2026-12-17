@@ -1,21 +1,21 @@
 {
   "date": "2026-12-16",
-  "startedAt": "2026-12-16T09:30:41.035Z",
-  "endedAt": "2026-12-16T09:33:23.024Z",
-  "durationSeconds": 162,
+  "startedAt": "2026-12-17T01:48:00.307Z",
+  "endedAt": "2026-12-17T01:50:44.130Z",
+  "durationSeconds": 164,
   "complete": false,
   "problems": [
     "financials: 12 types empty for every symbol: quarterlyTotalRevenue, annualTotalRevenue, trailingTotalRevenue, quarterlyEBITDA, annualEBITDA, trailingEBITDA, quarterlyDilutedEPS, annualDilutedEPS, trailingDilutedEPS, quarterlyDilutedAverageShares, annualDilutedAverageShares, trailingDilutedAverageShares"
   ],
   "datasets": {
     "symbols": {
-      "fetched": 13325,
+      "fetched": 13322,
       "sourceCreated": {
-        "nasdaqlisted": "1216202603:01",
-        "otherlisted": "1216202603:01"
+        "nasdaqlisted": "1216202620:41",
+        "otherlisted": "1216202620:41"
       },
       "file": "symbols.json.gz",
-      "bytes": 281323
+      "bytes": 281131
     },
     "universe": {
       "fetched": 503,
@@ -24,14 +24,14 @@
         "timestamp": "2026-12-07T04:48:17Z"
       },
       "file": "universe.json.gz",
-      "bytes": 41190
+      "bytes": 41187
     },
     "fundamentals": {
       "fetched": 503,
       "expected": 503,
       "failedCount": 0,
       "file": "fundamentals.json.gz",
-      "bytes": 893269,
+      "bytes": 899929,
       "failed": [],
       "modulesMissing": [
         "FISV (defaultKeyStatistics)",
@@ -43,7 +43,7 @@
       "expected": 503,
       "failedCount": 0,
       "file": "financials.json.gz",
-      "bytes": 1690822,
+      "bytes": 1690797,
       "failed": [],
       "typesEmptyForAll": [
         "quarterlyTotalRevenue",
