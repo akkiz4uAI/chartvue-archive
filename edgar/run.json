@@ -1,15 +1,15 @@
 {
- "startedAt": "2026-12-13T06:08:14.796Z",
- "endedAt": "2026-12-13T06:09:56.843Z",
- "durationSeconds": 102,
+ "startedAt": "2026-12-19T19:23:42.357Z",
+ "endedAt": "2026-12-19T19:25:25.438Z",
+ "durationSeconds": 103,
  "complete": true,
  "universe": {
   "kind": "archive",
-  "day": "2026-12-12",
+  "day": "2026-12-18",
   "members": 503
  },
- "written": 12,
- "unchanged": 491,
+ "written": 13,
+ "unchanged": 490,
  "failed": [],
  "noCik": [],
  "noFacts": [],
@@ -26,21 +26,22 @@
   "SNDK (2)",
   "SOLV (2)",
   "SW (2)",
+  "SYY (0)",
   "TKO (3)",
   "VYLR (0)"
  ],
  "facts": {
-  "total": 685309,
+  "total": 683976,
   "perCompany": {
-   "median": 1453,
-   "min": 39,
+   "median": 1454,
+   "min": 0,
    "max": 1893
   }
  },
- "bytes": 6648536,
+ "bytes": 6634230,
  "metrics": {
   "TotalRevenue": {
-   "companies": 501,
+   "companies": 500,
    "earliestYear": {
     "min": 2007,
     "median": 2008,
@@ -48,7 +49,7 @@
    }
   },
   "NetIncome": {
-   "companies": 503,
+   "companies": 502,
    "earliestYear": {
     "min": 2007,
     "median": 2008,
@@ -56,7 +57,7 @@
    }
   },
   "NetIncomeCommonStockholders": {
-   "companies": 503,
+   "companies": 502,
    "earliestYear": {
     "min": 2007,
     "median": 2008,
@@ -64,7 +65,7 @@
    }
   },
   "EBIT": {
-   "companies": 420,
+   "companies": 419,
    "earliestYear": {
     "min": 2007,
     "median": 2008,
@@ -72,7 +73,7 @@
    }
   },
   "ReconciledDepreciation": {
-   "companies": 451,
+   "companies": 450,
    "earliestYear": {
     "min": 2006,
     "median": 2008,
@@ -80,7 +81,7 @@
    }
   },
   "StockholdersEquity": {
-   "companies": 503,
+   "companies": 502,
    "earliestYear": {
     "min": 2006,
     "median": 2007,
@@ -88,7 +89,7 @@
    }
   },
   "TotalAssets": {
-   "companies": 503,
+   "companies": 502,
    "earliestYear": {
     "min": 2006,
     "median": 2009,
@@ -96,7 +97,7 @@
    }
   },
   "CurrentLiabilities": {
-   "companies": 424,
+   "companies": 423,
    "earliestYear": {
     "min": 2007,
     "median": 2009,
@@ -104,7 +105,7 @@
    }
   },
   "OperatingCashFlow": {
-   "companies": 502,
+   "companies": 501,
    "earliestYear": {
     "min": 2007,
     "median": 2008,
@@ -112,7 +113,7 @@
    }
   },
   "DilutedEPS": {
-   "companies": 496,
+   "companies": 495,
    "earliestYear": {
     "min": 2007,
     "median": 2008,
@@ -120,7 +121,7 @@
    }
   },
   "DilutedAverageShares": {
-   "companies": 496,
+   "companies": 495,
    "earliestYear": {
     "min": 2007,
     "median": 2008,
@@ -128,7 +129,7 @@
    }
   },
   "OrdinarySharesNumber": {
-   "companies": 486,
+   "companies": 485,
    "earliestYear": {
     "min": 2006,
     "median": 2009,
@@ -136,7 +137,7 @@
    }
   },
   "LongTermDebt": {
-   "companies": 478,
+   "companies": 477,
    "earliestYear": {
     "min": 2004,
     "median": 2009,
@@ -144,7 +145,7 @@
    }
   },
   "OperatingLeaseLiability": {
-   "companies": 491,
+   "companies": 490,
    "earliestYear": {
     "min": 2016,
     "median": 2019,
@@ -152,7 +153,7 @@
    }
   },
   "FinanceLeaseLiability": {
-   "companies": 260,
+   "companies": 259,
    "earliestYear": {
     "min": 2016,
     "median": 2019,
@@ -160,7 +161,7 @@
    }
   },
   "ShortTermBorrowings": {
-   "companies": 309,
+   "companies": 308,
    "earliestYear": {
     "min": 2007,
     "median": 2011,
@@ -168,7 +169,7 @@
    }
   },
   "CashAndCashEquivalents": {
-   "companies": 502,
+   "companies": 501,
    "earliestYear": {
     "min": 2006,
     "median": 2007,
@@ -176,7 +177,7 @@
    }
   },
   "CapitalExpenditure": {
-   "companies": 474,
+   "companies": 473,
    "earliestYear": {
     "min": 2006,
     "median": 2008,
@@ -184,7 +185,7 @@
    }
   },
   "CashDividendsPaid": {
-   "companies": 409,
+   "companies": 408,
    "earliestYear": {
     "min": 2007,
     "median": 2008,
@@ -193,38 +194,38 @@
   }
  },
  "tagsUsed": {
-  "RevenueFromContractWithCustomerExcludingAssessedTax": 278,
-  "NetIncomeLoss": 498,
+  "RevenueFromContractWithCustomerExcludingAssessedTax": 277,
+  "NetIncomeLoss": 497,
   "ProfitLoss": 84,
-  "OperatingIncomeLoss": 420,
-  "DepreciationDepletionAndAmortization": 363,
-  "StockholdersEquity": 495,
+  "OperatingIncomeLoss": 419,
+  "DepreciationDepletionAndAmortization": 362,
+  "StockholdersEquity": 494,
   "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": 326,
-  "Assets": 503,
-  "LiabilitiesCurrent": 424,
-  "NetCashProvidedByUsedInOperatingActivities": 501,
-  "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": 198,
-  "EarningsPerShareDiluted": 496,
-  "WeightedAverageNumberOfDilutedSharesOutstanding": 496,
-  "dei:EntityCommonStockSharesOutstanding": 473,
-  "LongTermDebt": 429,
+  "Assets": 502,
+  "LiabilitiesCurrent": 423,
+  "NetCashProvidedByUsedInOperatingActivities": 500,
+  "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": 197,
+  "EarningsPerShareDiluted": 495,
+  "WeightedAverageNumberOfDilutedSharesOutstanding": 495,
+  "dei:EntityCommonStockSharesOutstanding": 472,
+  "LongTermDebt": 428,
   "LongTermDebtNoncurrent": 280,
-  "OperatingLeaseLiability": 491,
-  "ShortTermBorrowings": 246,
-  "CashAndCashEquivalentsAtCarryingValue": 488,
-  "PaymentsToAcquireProductiveAssets": 136,
-  "PaymentsOfDividendsCommonStock": 282,
+  "OperatingLeaseLiability": 490,
+  "ShortTermBorrowings": 245,
+  "CashAndCashEquivalentsAtCarryingValue": 487,
+  "PaymentsToAcquireProductiveAssets": 135,
+  "PaymentsOfDividendsCommonStock": 281,
   "Revenues": 399,
-  "SalesRevenueNet": 208,
-  "NetIncomeLossAvailableToCommonStockholdersBasic": 306,
-  "DepreciationAndAmortization": 200,
+  "SalesRevenueNet": 207,
+  "NetIncomeLossAvailableToCommonStockholdersBasic": 305,
+  "DepreciationAndAmortization": 199,
   "CommonStockSharesOutstanding": 396,
-  "FinanceLeaseLiability": 260,
+  "FinanceLeaseLiability": 259,
   "CommercialPaper": 133,
   "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 157,
   "PaymentsToAcquirePropertyPlantAndEquipment": 396,
   "PaymentsOfDividends": 210,
-  "LongTermDebtAndCapitalLeaseObligations": 155,
+  "LongTermDebtAndCapitalLeaseObligations": 154,
   "DebtInstrumentCarryingAmount": 169,
   "OtherShortTermBorrowings": 36,
   "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities": 81,
