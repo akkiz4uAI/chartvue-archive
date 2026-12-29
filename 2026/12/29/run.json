@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-29",
+  "startedAt": "2026-12-29T21:20:41.190Z",
+  "endedAt": "2026-12-29T21:23:23.328Z",
+  "durationSeconds": 162,
+  "complete": true,
+  "problems": [],
+  "datasets": {
+    "symbols": {
+      "fetched": 13300,
+      "sourceCreated": {
+        "nasdaqlisted": "1229202615:41",
+        "otherlisted": "1229202615:41"
+      },
+      "file": "symbols.json.gz",
+      "bytes": 280645
+    },
+    "universe": {
+      "fetched": 503,
+      "revision": {
+        "id": 1392937500,
+        "timestamp": "2026-12-23T03:13:00Z"
+      },
+      "file": "universe.json.gz",
+      "bytes": 41143
+    },
+    "fundamentals": {
+      "fetched": 503,
+      "expected": 503,
+      "failedCount": 0,
+      "file": "fundamentals.json.gz",
+      "bytes": 904649,
+      "failed": [],
+      "modulesMissing": [
+        "FISV (defaultKeyStatistics)",
+        "FOX (earningsTrend)"
+      ]
+    },
+    "financials": {
+      "fetched": 503,
+      "expected": 503,
+      "failedCount": 0,
+      "file": "financials.json.gz",
+      "bytes": 1693374,
+      "failed": [],
+      "typesEmptyForAll": [
+        "quarterlyTotalRevenue",
+        "annualTotalRevenue",
+        "trailingTotalRevenue",
+        "quarterlyEBITDA",
+        "annualEBITDA",
+        "trailingEBITDA",
+        "quarterlyDilutedEPS",
+        "annualDilutedEPS",
+        "trailingDilutedEPS",
+        "quarterlyDilutedAverageShares",
+        "annualDilutedAverageShares",
+        "trailingDilutedAverageShares"
+      ]
+    }
+  }
+}
